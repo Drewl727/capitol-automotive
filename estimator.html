@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Repair Cost Estimator — Capitol Automotive LLC, Hartford CT</title>
+  <meta name="description" content="Get a quick repair cost estimate for your vehicle. Select your vehicle type and service to see Hartford-area price ranges — no sign-up required.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ── Header / Nav ─────────────────────────────────────── -->
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-logo" href="index.html" aria-label="Capitol Automotive LLC — Home">
+        <svg class="nav-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+        </svg>
+        <span class="nav-logo-name">Capitol <strong>Automotive</strong></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="services.html">Services</a></li>
+        <li><a class="nav-link" href="about.html">About</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+        <li><a class="nav-link" href="estimator.html" aria-current="page">Estimator</a></li>
+      </ul>
+
+      <a class="nav-cta" href="tel:8602362602">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17.4z"/>
+        </svg>
+        (860) 236-2602
+      </a>
+
+      <button class="hamburger" id="nav-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-panel">
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ── Mobile Nav Panel ──────────────────────────────────── -->
+  <nav class="nav-panel" id="nav-panel" aria-label="Mobile navigation">
+    <a class="nav-link" href="index.html">Home</a>
+    <a class="nav-link" href="services.html">Services</a>
+    <a class="nav-link" href="about.html">About</a>
+    <a class="nav-link" href="contact.html">Contact</a>
+    <a class="nav-link" href="estimator.html" aria-current="page">Estimator</a>
+    <a class="nav-panel-cta" href="tel:8602362602">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17.4z"/>
+      </svg>
+      Call Now: (860) 236-2602
+    </a>
+  </nav>
+
+  <main id="main">
+
+    <!-- ── Page Header ───────────────────────────────────────── -->
+    <section class="page-header">
+      <div class="page-header-inner">
+        <p class="page-eyebrow">Free Tool</p>
+        <h1 class="page-title">Repair Cost Estimator</h1>
+        <p class="page-sub">Select your vehicle type and service to see a Hartford-area price range. No sign-up, no strings.</p>
+      </div>
+    </section>
+
+    <!-- ── Estimator Tool ────────────────────────────────────── -->
+    <section class="section section-alt" id="estimator" aria-label="Repair cost estimator">
+      <div class="container" style="max-width: 860px;">
+
+        <!-- Step 1 — Vehicle Type -->
+        <div class="est-step" id="est-step-1" role="group" aria-labelledby="step1-title">
+          <div class="est-step-badge">
+            <span class="est-step-num" aria-hidden="true">1</span>
+            Step 1 of 2
+          </div>
+          <h2 class="est-step-title" id="step1-title">What type of vehicle do you drive?</h2>
+
+          <div class="est-grid est-grid--vehicle">
+
+            <button class="est-opt" data-vehicle="sedan" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-car"></i>
+              </span>
+              <span class="est-btn-text">Sedan / Coupe</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-vehicle="suv" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-truck-suv" style="font-size:0.85rem;"></i>
+              </span>
+              <span class="est-btn-text">SUV / Crossover</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-vehicle="truck" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-truck"></i>
+              </span>
+              <span class="est-btn-text">Truck / Van</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-vehicle="luxury" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-gem"></i>
+              </span>
+              <span class="est-btn-text">Luxury / European</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+          </div>
+        </div>
+
+        <!-- Step 2 — Service (hidden until vehicle selected) -->
+        <div class="est-step" id="est-step-2" hidden role="group" aria-labelledby="step2-title">
+          <div class="est-step-badge">
+            <span class="est-step-num" aria-hidden="true">2</span>
+            Step 2 of 2
+          </div>
+          <h2 class="est-step-title" id="step2-title">What service do you need?</h2>
+
+          <div class="est-grid est-grid--services">
+
+            <button class="est-opt" data-service="oil-change" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-oil-can"></i>
+              </span>
+              <span class="est-btn-text">Oil Change</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-service="brakes" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-circle-stop"></i>
+              </span>
+              <span class="est-btn-text">Brake Pads &amp; Rotors</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-service="tire-rotation" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-arrows-rotate"></i>
+              </span>
+              <span class="est-btn-text">Tire Rotation &amp; Balance</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-service="battery" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-car-battery"></i>
+              </span>
+              <span class="est-btn-text">Battery Replacement</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-service="diagnostics" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-laptop-medical"></i>
+              </span>
+              <span class="est-btn-text">Engine Diagnostics</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-service="exhaust" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-wind"></i>
+              </span>
+              <span class="est-btn-text">Exhaust Repair</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-service="towing" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-truck-medical"></i>
+              </span>
+              <span class="est-btn-text">Towing (flat rate)</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+            <button class="est-opt" data-service="body-work" aria-pressed="false">
+              <span class="est-opt-icon" aria-hidden="true">
+                <i class="fa-solid fa-paint-roller"></i>
+              </span>
+              <span class="est-btn-text">Body Work / Dent Repair</span>
+              <span class="est-check" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/><polyline points="9 12 11 14 15 10"/>
+                </svg>
+              </span>
+            </button>
+
+          </div>
+        </div>
+
+        <!-- Result card — always in DOM so aria-live works -->
+        <div
+          id="est-result"
+          class="est-result"
+          role="region"
+          aria-live="polite"
+          aria-label="Your repair cost estimate"
+        ></div>
+
+        <!-- Start Over (hidden until result shown) -->
+        <div class="est-reset-wrap" id="est-reset-wrap" hidden>
+          <button class="est-reset" id="est-reset">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 .49-3.51"/>
+            </svg>
+            Start Over
+          </button>
+        </div>
+
+        <p class="est-disclaimer">
+          Estimates reflect typical Hartford-area prices and are for general reference only. Your actual cost may vary based on vehicle condition, parts availability, and specific work required. Call us for a firm quote before authorizing any work.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- ── CTA Strip ─────────────────────────────────────────── -->
+    <section class="cta-strip" aria-label="Call to action">
+      <div class="container cta-strip-inner">
+        <div>
+          <h2 class="cta-strip-title">Ready for Your Exact Quote?</h2>
+          <p class="cta-strip-sub">Estimates are just a starting point. Call us and we'll give you a firm number.</p>
+        </div>
+        <a class="btn btn-white btn-lg" href="tel:8602362602">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17.4z"/>
+          </svg>
+          (860) 236-2602
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ── Footer ────────────────────────────────────────────── -->
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <svg class="footer-logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+          Capitol <strong>Automotive</strong> LLC
+        </div>
+        <p class="footer-tagline">Your neighborhood auto shop on Capitol Ave, Hartford. Honest work, fair prices.</p>
+      </div>
+      <div>
+        <p class="footer-col-title">Quick Links</p>
+        <ul class="footer-links" role="list">
+          <li><a class="footer-link" href="index.html">Home</a></li>
+          <li><a class="footer-link" href="services.html">Services</a></li>
+          <li><a class="footer-link" href="about.html">About Us</a></li>
+          <li><a class="footer-link" href="contact.html">Contact</a></li>
+          <li><a class="footer-link" href="estimator.html">Estimator</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-col-title">Contact</p>
+        <div class="footer-contact-row">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <a href="tel:8602362602">(860) 236-2602</a>
+        </div>
+        <div class="footer-contact-row">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          <address style="font-style:normal;">971 Capitol Ave<br>Hartford, CT 06106</address>
+        </div>
+        <div class="footer-contact-row">
+          <i class="fa-regular fa-clock" aria-hidden="true"></i>
+          <span>Mon–Fri 9AM–5PM</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Capitol Automotive LLC &mdash; 971 Capitol Ave, Hartford, CT 06106 &mdash; Demo site for pitch purposes</p>
+    </div>
+  </footer>
+
+  <a class="float-call" href="tel:8602362602" aria-label="Call Capitol Automotive at (860) 236-2602">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 17.4z"/>
+    </svg>
+    Call Now
+  </a>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

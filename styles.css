@@ -1289,7 +1289,327 @@ button {
 }
 
 /* ============================================================
-   18. Scroll Fade-in Animation
+   18. Estimator Teaser (Home page)
+   ============================================================ */
+.est-teaser {
+  background: var(--c-dark-surface);
+  padding: 48px 24px;
+}
+
+.est-teaser-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: var(--max-w);
+  margin-inline: auto;
+}
+
+.est-teaser-title {
+  font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+  font-weight: 800;
+  color: var(--c-white);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.est-teaser-sub {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.6);
+  text-wrap: pretty;
+  margin-top: 6px;
+}
+
+@media (min-width: 768px) {
+  .est-teaser-inner {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* ============================================================
+   19. Estimator Page — Tool
+   ============================================================ */
+
+/* Step cards */
+.est-step {
+  background: var(--c-white);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  margin-bottom: 16px;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 280ms ease-out, transform 280ms ease-out;
+}
+
+.est-step.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .est-step {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Step badge */
+.est-step-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--c-red);
+  margin-bottom: 8px;
+}
+
+.est-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  background: var(--c-red);
+  color: var(--c-white);
+  border-radius: 50%;
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.est-step-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--c-dark);
+  margin-bottom: 20px;
+  text-wrap: balance;
+}
+
+/* Option grids */
+.est-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+@media (min-width: 1280px) {
+  .est-grid--vehicle  { grid-template-columns: repeat(4, 1fr); }
+  .est-grid--services { grid-template-columns: repeat(4, 1fr); }
+}
+
+/* Option buttons */
+.est-opt {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  background: var(--c-white);
+  border: 2px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--c-dark);
+  transition: border-color var(--t), background-color var(--t), color var(--t);
+  min-height: 54px;
+  width: 100%;
+  position: relative;
+}
+
+.est-opt:hover {
+  border-color: var(--c-red);
+  background: rgba(230, 57, 70, 0.04);
+}
+
+.est-opt:focus-visible {
+  outline: 3px solid var(--c-red);
+  outline-offset: 2px;
+}
+
+.est-opt[aria-pressed="true"] {
+  border-color: var(--c-red);
+  background: rgba(230, 57, 70, 0.06);
+  color: var(--c-red);
+}
+
+/* Icon inside button */
+.est-opt-icon {
+  font-size: 1rem;
+  color: var(--c-muted);
+  flex-shrink: 0;
+  width: 18px;
+  text-align: center;
+  transition: color var(--t);
+}
+
+.est-opt[aria-pressed="true"] .est-opt-icon {
+  color: var(--c-red);
+}
+
+/* Checkmark */
+.est-check {
+  margin-left: auto;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  color: var(--c-red);
+  opacity: 0;
+  transform: scale(0.5);
+  transition: opacity var(--t), transform var(--t);
+}
+
+.est-opt[aria-pressed="true"] .est-check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .est-check { transition: none; }
+}
+
+/* ── Result card ─────────────────────────────────────────── */
+.est-result {
+  background: var(--c-dark);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  color: var(--c-white);
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 280ms ease-out, transform 280ms ease-out;
+  margin-bottom: 16px;
+}
+
+.est-result.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .est-result {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.est-result-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.est-result-service {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 4px;
+}
+
+.est-result-price {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--c-white);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Urgency badge */
+.est-urgency {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.est-urgency--now  { background: rgba(230, 57, 70, 0.22);  color: #ff8080; }
+.est-urgency--soon { background: rgba(251, 191, 36, 0.2);   color: #fbbf24; }
+.est-urgency--wait { background: rgba(52, 211, 153, 0.18);  color: #34d399; }
+
+.est-result-note {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.65);
+  line-height: 1.68;
+  text-wrap: pretty;
+  margin-bottom: 24px;
+  max-width: 68ch;
+}
+
+.est-result-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@media (min-width: 768px) {
+  .est-result-ctas {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* ── Reset button ────────────────────────────────────────── */
+.est-reset-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.est-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--c-muted);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 10px 16px;
+  background: none;
+  border: none;
+  font-family: inherit;
+  border-radius: var(--radius);
+  transition: color var(--t);
+  min-height: 44px;
+}
+
+.est-reset:hover { color: var(--c-dark); }
+
+.est-reset:focus-visible {
+  outline: 2px solid var(--c-red);
+  outline-offset: 2px;
+}
+
+/* Disclaimer */
+.est-disclaimer {
+  font-size: 0.78rem;
+  color: var(--c-muted);
+  text-align: center;
+  max-width: 60ch;
+  margin-inline: auto;
+  line-height: 1.6;
+  text-wrap: pretty;
+  margin-top: 8px;
+}
+
+/* ============================================================
+   20. Scroll Fade-in Animation
    ============================================================ */
 .fade-in {
   opacity: 0;
